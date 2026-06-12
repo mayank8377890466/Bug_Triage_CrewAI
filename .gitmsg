@@ -1,0 +1,9 @@
+Initial commit: Bug Triage CrewAI with JIRA integration
+
+- JIRA tools (JiraGetIssueTool, JiraSearchTool) as CrewAI BaseTool
+- Bug triage pipeline: Triage Analyst, Root Cause Investigator, Test Recommendations
+- Dynamic issue key via CLI argument or interactive prompt
+- LLM via Groq (llama-3.3-70b-versatile)
+- MCP server (jira_mcp_server.py) for alternative integration
+
+Co-authored-by: CommandCodeBot <noreply@commandcode.ai>
